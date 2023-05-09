@@ -1,0 +1,113 @@
+@use "../../style/variables" as *;
+
+// Navigation styles
+.navbar {
+  box-shadow: $shadow;
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: $color-white;
+  padding: 3rem;
+  z-index: 2;
+  transition: all 0.3s ease;
+
+  &.sticky {
+    height: 60px;
+    background-color: rgba($color-white, 0.9);
+  }
+
+  .logo {
+    a {
+      img {
+        width: 3rem;
+        height: 3rem;
+      }
+    }
+  }
+
+  .menu-icon {
+    display: none;
+    font-size: 28px;
+    color: $color-yellow;
+    cursor: pointer;
+
+    @media screen and (max-width: 768px) {
+      display: block;
+    }
+  }
+
+  nav {
+    display: flex;
+
+    @media screen and (max-width: 768px) {
+      position: fixed;
+      top: 80px;
+      left: -100%;
+      width: 100%;
+      height: calc(100% - 80px);
+      background-color: $color-green;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      transition: all 0.3s ease;
+      
+      &.show {
+        left: 0;
+      }
+    }
+
+    a {
+      display: block;
+      padding: 0 20px;
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 80px;
+      color: $color-green;
+      text-decoration: none;
+      transition: all 0.2s ease;
+
+      &:hover,
+      &.active {
+        // background-color: $color-yellow;
+        color: $color-yellow;
+      }
+
+      @media screen and (max-width: 768px) {
+        line-height: 40px;
+        font-size: 24px;
+        margin-bottom: 20px;
+        padding: 0;
+        color: $color-white;
+      }
+    }
+
+    button {
+      margin-left: 20px;
+      padding: 12px 24px;
+      background-color: $color-buttons;
+      color: $color-white;
+      font-size: 16px;
+      font-weight: 500;
+      border: none;
+      margin: 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+
+      &:hover {
+        background-color: lighten($color-buttons, 10%);
+      }
+
+      @media screen and (max-width: 768px) {
+        margin-left: 0;
+        background-color: $color-yellow;
+        color: $color-green;
+      }
+    }
+  }
+}
