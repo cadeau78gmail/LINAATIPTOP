@@ -40,14 +40,13 @@ const Footer = () => {
               <h3 className="footer__title">Contact Us</h3>
               <ul className="footer__list">
                 <li>
-                  <span>Address:</span> 123 Main Street, Suite 200, New York, NY
-                  10001
+                  <span>Address:</span> Kimironko Road. KG 24st Kigali Rwanda
                 </li>
                 <li>
-                  <span>Phone:</span> +1 (555) 123-4567
+                  <span>Phone:</span> +250 785486343/+250788252005
                 </li>
                 <li>
-                  <span>Email:</span> info@tiptopconsultancy.com
+                  <span>Email:</span> tiptopbooks2017@gmail.com
                 </li>
               </ul>
             </div>

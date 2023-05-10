@@ -34,6 +34,8 @@
     display: none;
     font-size: 28px;
     color: $color-yellow;
+    position: relative;
+    z-index: 10;
     cursor: pointer;
 
     @media screen and (max-width: 768px) {
@@ -46,16 +48,17 @@
 
     @media screen and (max-width: 768px) {
       position: fixed;
-      top: 80px;
+      top: 0px;
       left: -100%;
       width: 100%;
-      height: calc(100% - 80px);
+      // height: calc(100% - 80px);
+      bottom: 0;
       background-color: $color-green;
       flex-direction: column;
       justify-content: center;
       align-items: center;
       transition: all 0.3s ease;
-      
+
       &.show {
         left: 0;
       }
@@ -109,5 +112,8 @@
         color: $color-green;
       }
     }
+  }
+  @media (max-width: 760px) {
+    padding: 2rem;
   }
 }
