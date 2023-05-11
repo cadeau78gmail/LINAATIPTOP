@@ -259,6 +259,9 @@ $font-family: "Open Sans", sans-serif;
     padding: 1rem 2rem;
     cursor: pointer;
     color: #222;
+    border: 1px solid $color-yellow;
+    border-radius: $radius;
+    color: $color-yellow;
     transition: color 0.3s ease;
     &:hover {
       color: $color-white;
@@ -277,7 +280,7 @@ $font-family: "Open Sans", sans-serif;
       // background-color: $color-yellow;
       transform: translateY(-50%);
     }
-    @media (max-width:760px) {
+    @media (max-width: 760px) {
       padding: 1rem;
       font-size: 1rem;
     }
@@ -424,8 +427,267 @@ $font-family: "Open Sans", sans-serif;
   }
 
   @media (max-width: 760px) {
-    &{
+    & {
       padding: 1rem;
+    }
+  }
+}
+.our-team {
+  padding: 80px 0;
+
+  h1 {
+    color: $color-yellow;
+    text-align: center;
+    font-size: 2.5rem;
+    margin: 2rem 0;
+  }
+  .section-header {
+    text-align: center;
+    margin-bottom: 50px;
+
+    h2 {
+      font-size: 36px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    p {
+      font-size: 16px;
+      color: #888;
+    }
+  }
+
+  .team-members {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .team-member {
+    width: 30%;
+    // border: 1px solid;
+    padding: 2rem 0;
+    background-color: white;
+    box-shadow: $shadow;
+    border-radius: $radius;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 60px;
+
+    @media (max-width: 768px) {
+      width: 75%;
+    }
+
+    @media (max-width: 480px) {
+      width: 90%;
+    }
+
+    .team-member-photo {
+      position: relative;
+      overflow: hidden;
+      border-radius: 50%;
+      width: 200px;
+      height: 200px;
+      margin-bottom: 20px;
+
+      img {
+        width: 100%;
+        height: auto;
+      }
+
+      .team-member-socials {
+        position: absolute;
+        bottom: -30px;
+        left: 0;
+        right: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: 0.3s ease;
+
+        a {
+          color: #fff;
+          background-color: $color-yellow;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          width: 40px;
+          height: 40px;
+          border-radius: 50%;
+          margin: 0 10px;
+          transition: 0.3s ease;
+
+          &:hover {
+            background-color: #555;
+          }
+        }
+      }
+
+      &:hover .team-member-socials {
+        bottom: 0;
+      }
+    }
+
+    h3 {
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    p {
+      font-size: 16px;
+      color: #888;
+      text-align: center;
+    }
+  }
+}
+// OurMission Component
+
+.our-mission {
+  padding: 60px 0;
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 40px;
+
+    h2 {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: $color-yellow;
+    }
+
+    p {
+      font-size: 18px;
+      font-weight: 400;
+    }
+  }
+
+  .mission-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+    .mission-item {
+      display: flex;
+      align-items: center;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+
+      &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+      }
+
+      svg {
+        font-size: 36px;
+        margin-right: 10px;
+        color: $color-buttons;
+      }
+
+      p {
+        font-size: 18px;
+        font-weight: 400;
+        margin: 0;
+      }
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .mission-list {
+      .mission-item {
+        flex-basis: calc(50% - 40px);
+      }
+    }
+  }
+
+  @media screen and (max-width: 480px) {
+    .section-header h2 {
+      font-size: 28px;
+    }
+
+    .mission-list {
+      .mission-item {
+        flex-basis: 100%;
+      }
+    }
+  }
+}
+.our-values {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 0;
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 40px;
+
+    h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: $color-yellow;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  .value-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    .value-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 20px;
+      padding: 20px;
+      width: 25%;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease-in-out;
+
+      &:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+      }
+
+      svg {
+        font-size: 40px;
+        margin-bottom: 20px;
+        color: $color-buttons;
+      }
+
+      h3 {
+        font-size: 24px;
+        margin-bottom: 10px;
+      }
+
+      p {
+        font-size: 16px;
+        text-align: center;
+      }
+    }
+  }
+
+  // Responsive Styling
+  @media (max-width: 768px) {
+    .value-list {
+      .value-item {
+        width: 100%;
+      }
     }
   }
 }
@@ -734,6 +996,72 @@ $font-family: "Open Sans", sans-serif;
 }
 
 // Main section styles
+.services {
+  padding: 80px 20px;
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 60px;
+
+    h2 {
+      font-size: 36px;
+      color: $color-yellow;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #707070;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-gap: 40px;
+  }
+
+  .service-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease-in-out;
+
+    &:hover {
+      transform: translateY(-10px);
+      box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .service-icon {
+      font-size: 50px;
+      color: $color-buttons;
+      margin-bottom: 20px;
+    }
+
+    .service-title {
+      font-size: 24px;
+      font-weight: 500;
+      margin-bottom: 10px;
+      text-align: center;
+      color: #222;
+    }
+
+    .service-description {
+      font-size: 18px;
+      text-align: center;
+      color: #707070;
+      max-width: 300px;
+      margin: 0 auto;
+    }
+  }
+}
 
 .company-history {
   background-color: #f8f8f8;
@@ -744,6 +1072,7 @@ $font-family: "Open Sans", sans-serif;
     font-weight: bold;
     text-align: center;
     margin-bottom: 30px;
+    color: $color-yellow;
   }
 
   &__description {

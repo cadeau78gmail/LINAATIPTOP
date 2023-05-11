@@ -4,7 +4,7 @@ const Hero = () => {
   return (
     <section className="hero">
       <div className="hero-content">
-        <h1>Welcome to Tip Top Consultancy Group Ltd</h1>
+        <h1>Welcome to Tip Top Consultancy Ltd</h1>
         <p>
           At Tip Top Consultancy Group Ltd, we offer top-notch educational
           products and services to help children develop their emotional
