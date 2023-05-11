@@ -9,7 +9,7 @@ const Home = () => {
       <Hero />
       <Services />
       <About />
-      <Testimonials />
+      {/* <Testimonials /> */}
     </div>
   );
 };

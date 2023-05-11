@@ -73,7 +73,10 @@ const NavBar = () => {
     <header className={navClass}>
       <div className="logo">
         <Link to="/">
-          <img src="/logo.jpeg" alt="logo" />
+          <img
+            src="https://res.cloudinary.com/nrob/image/upload/v1683647458/tip%20top%20consultancy/kq5ut31yob4ogmskmqkf.jpg"
+            alt="logo"
+          />
         </Link>
       </div>
       <nav className={isOpen ? "nav-animation show" : "nav-animation hide"}>
@@ -82,9 +85,6 @@ const NavBar = () => {
             {name}
           </NavLink>
         ))}
-        <button>
-          <TbArrowsJoin2 /> Join Us
-        </button>
       </nav>
       {/* <div> */}
       <span className="menu-icon" onClick={toggleMenu}>

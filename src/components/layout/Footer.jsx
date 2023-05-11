@@ -10,13 +10,16 @@ const Footer = () => {
           <div className="footer__content">
             <div className="footer__item">
               <div className="footer__logo">
-                <img src="/logo.jpeg" alt="Tip Top Consultancy Group" />
+                <img
+                  src="https://res.cloudinary.com/nrob/image/upload/v1683647458/tip%20top%20consultancy/kq5ut31yob4ogmskmqkf.jpg"
+                  alt="Tip Top Consultancy Group"
+                />
               </div>
               <p className="footer__text">
-                Tip Top Consultancy Group offers professional consulting
-                services to businesses of all sizes. Our team of experts has
-                extensive experience helping companies improve their operations
-                and increase their profitability.
+                Tip Top Consultancy offers professional consulting services to
+                businesses of all sizes. Our team of experts has extensive
+                experience helping companies improve their operations and
+                increase their profitability.
               </p>
             </div>
             <div className="footer__item">

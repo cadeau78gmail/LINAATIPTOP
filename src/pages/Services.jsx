@@ -1,6 +1,7 @@
 import React from "react";
 import HeroSection from "../components/HeroSection";
 import OurServices from "../components/OurService";
+import OurProducts from "../components/OurProduct";
 
 const Services = () => {
   return (
@@ -11,6 +12,7 @@ const Services = () => {
         backgroundImage="https://res.cloudinary.com/nrob/image/upload/v1683698682/tip%20top%20consultancy/fr70ie1tparva35opik8.jpg"
       />
       <OurServices />
+      <OurProducts />
     </div>
   );
 };

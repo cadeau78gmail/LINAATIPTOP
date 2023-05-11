@@ -7,6 +7,7 @@ import Resources from "./pages/Resources";
 import ContactUs from "./pages/ContactUs";
 import Shared from "./components/common/Shared";
 import  "./App.scss"
+import SmoothScroll from "./helpers/SmothScroll";
 
 const routes = [
   {
@@ -40,7 +41,9 @@ function App() {
             ))}
           </Route>
         ))}
+        
       </Routes>
+      <SmoothScroll/>
     </BrowserRouter>
   );
 }

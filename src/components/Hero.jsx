@@ -6,7 +6,7 @@ const Hero = () => {
       <div className="hero-content">
         <h1>Welcome to Tip Top Consultancy Ltd</h1>
         <p>
-          At Tip Top Consultancy Group Ltd, we offer top-notch educational
+          At Tip Top Consultancy  Ltd, we offer top-notch educational
           products and services to help children develop their emotional
           intelligence, creativity, and growth. Our exciting workbooks, coloring
           books, readers, charts, toys, and other related education consultancy
