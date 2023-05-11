@@ -36,15 +36,11 @@ const ContactUs = () => {
         <div className="contact-us-info">
           <div className="contact-us-section">
             <FaMapMarkerAlt className="contact-us-icon" />
-            <p>
-              <strong>Address:</strong>
-              Kimironko Road. KG 24st Kigali Rwanda
-            </p>
+            <p>Kimironko Road. KG 24st Kigali Rwanda</p>
           </div>
           <div className="contact-us-section">
             <FaEnvelope className="contact-us-icon" />
             <p>
-              <strong>Email:</strong>
               <a href="mailto:info@tiptopconsultancy.com">
                 info@tiptopconsultancy.com
               </a>
@@ -53,34 +49,24 @@ const ContactUs = () => {
           <div className="contact-us-section">
             <FaPhone className="contact-us-icon" />
             <p>
-              <strong>Phone:</strong>
               <a href="tel:+11234567890">+250 785-486-343 / +250 788-252-005</a>
             </p>
           </div>
           <div className="contact-us-section">
             <FaClock className="contact-us-icon" />
-            <p>
-              <strong>Hours:</strong>
-              Monday - Friday: 9am - 5pm
-            </p>
+            <p>Monday - Friday: 9am - 5pm</p>
           </div>
           <div className="contact-us-section">
             <FaFacebookSquare className="contact-us-icon" />
-            <p>
-              <strong>Facebook:</strong> Tiptop Consultancy
-            </p>
+            <p>Tiptop Consultancy</p>
           </div>
           <div className="contact-us-section">
             <FaTwitterSquare className="contact-us-icon" />
-            <p>
-              <strong>Twitter:</strong> @tiptopconsult
-            </p>
+            <p>@tiptopconsult</p>
           </div>
           <div className="contact-us-section">
             <FaLinkedin className="contact-us-icon" />
-            <p>
-              <strong>LinkedIn:</strong> Tiptop Consultancy
-            </p>
+            <p>Tiptop Consultancy</p>
           </div>
         </div>
 

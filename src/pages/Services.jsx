@@ -1,11 +1,12 @@
+import React from "react";
 import HeroSection from "../components/HeroSection";
 
 const Services = () => {
   return (
     <div>
       <HeroSection
-        title="Our Services"
-        subtitle="We offer a wide range of consulting services at Tip Top Consultancy Group. From strategic planning to project management, we have the expertise to help businesses of all sizes achieve their goals. Our team of experts works closely with clients to develop customized solutions that meet their unique needs. Contact us today to learn more about our services and how we can help your business succeed."
+        title="Services"
+        subtitle="At Tip Top, we are dedicated to delivering top-notch service and support to our clients. We are committed to providing the best possible customer experience, and we strive to build long-term relationships with our clients based on trust, integrity, and mutual respect."
         backgroundImage="https://res.cloudinary.com/nrob/image/upload/v1683698682/tip%20top%20consultancy/fr70ie1tparva35opik8.jpg"
       />
     </div>

@@ -78,7 +78,8 @@ const Footer = () => {
           <div className="footer__content">
             <div className="footer__item">
               <p className="footer__copy">
-                © 2023 Tip Top Consultancy Group. All rights reserved.
+                © {new Date().getFullYear()} Tip Top Consultancy Group. All
+                rights reserved.
               </p>
             </div>
           </div>
