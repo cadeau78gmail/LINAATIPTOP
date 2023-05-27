@@ -74,6 +74,9 @@
       width: 100%;
       padding: 2rem 0;
       height: 100vh;
+      @media(max-width: 760px){
+        height: 100%;
+      }
     }
 
     &__close {
