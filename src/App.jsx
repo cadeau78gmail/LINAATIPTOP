@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+
 import Home from "./pages/Home";
 import AboutUs from "./pages/AboutUs";
 import Services from "./pages/Services";
@@ -17,7 +18,7 @@ const routes = [
       { path: "/", element: <Home />, index: true },
       { path: "about-us", element: <AboutUs /> },
       { path: "services", element: <Services /> },
-      { path: "projects", element: <Projects /> },
+      // { path: "projects", element: <Projects /> },
       { path: "resources", element: <Resources /> },
       { path: "contact-us", element: <ContactUs /> },
       { path: "*", element: <h1>Error page is here</h1> },

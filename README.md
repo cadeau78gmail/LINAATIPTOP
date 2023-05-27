@@ -1,6 +1,6 @@
-# Tip Top Consultancy Group Ltd.
+# Tip Top Consultancy.
 
-This is a website for Tip Top Consultancy Group Ltd., a company that provides education consultancy services.
+This is a website for Tip Top Consultancy., a company that provides education consultancy services.
 
 ## Technologies Used
 

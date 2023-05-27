@@ -15,7 +15,8 @@ const AboutUs = () => {
       />
       {/* <Introduction /> */}
       <CompanyHistory />
-      <OurMission />
+      {/* <OurMission /> */}
+      
       <OurValues />
       {/* <Team /> */}
     </div>

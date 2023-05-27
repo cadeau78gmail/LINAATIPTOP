@@ -1,5 +1,4 @@
-@use "./style/variables" as *;
-@use "./style/shared" as *;
+@use "./style/forward" as *;
 
 .hero {
   height: 100vh;
@@ -17,7 +16,7 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url("https://res.cloudinary.com/nrob/image/upload/v1683698683/tip%20top%20consultancy/jstedsvd0qnfgjcjalpu.jpg");
+    background-image: url("https://res.cloudinary.com/nrob/image/upload/v1685181964/tip%20top%20consultancy/ilbxiaktov3g8w3rpvqd.png");
     background-size: cover;
     background-position: center;
     opacity: 0.7;
@@ -39,6 +38,10 @@
       font-size: 1.5rem;
       margin-bottom: 2rem;
       color: #fff;
+      background-color: #2885f0;
+      border-radius: 8px;
+
+      padding: 1rem;
       text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
     }
 
@@ -148,6 +151,53 @@
       }
     }
   }
+}
+
+.about-us1 {
+  padding: 2.5rem;
+
+  &__title {
+    font-size: 3rem;
+    color: $color-yellow;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  &__description {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  @media screen and (max-width: 768px) {
+    padding: 30px 0;
+
+    &__title {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    &__description {
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+  }
+  @media (max-width: 1024px) {
+      padding: 2rem;
+  }
+  @media (max-width: 768px) {
+      padding: 1rem;
+  }
+    
+  
+}
+
+.container {
+  // max-width: 1200px;
+
+  margin: 0 auto;
+  padding: 0 15px;
 }
 
 .services {
@@ -1019,7 +1069,7 @@ $font-family: "Open Sans", sans-serif;
 
   .services-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     grid-gap: 40px;
   }
 
@@ -1057,14 +1107,13 @@ $font-family: "Open Sans", sans-serif;
       font-size: 18px;
       text-align: center;
       color: #707070;
-      max-width: 300px;
+      max-width: 90%;
       margin: 0 auto;
     }
   }
 }
 
 // Variables
-
 
 // Mixins
 @mixin clearfix {
@@ -1316,7 +1365,6 @@ $font-family: "Open Sans", sans-serif;
   }
 }
 
-
-.gallery{
+.gallery {
   padding: 2rem 0;
 }

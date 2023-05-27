@@ -6,7 +6,7 @@ const CompanyHistory = () => {
       <div className="container">
         <h2 className="company-history__title">Our History</h2>
         <p className="company-history__description">
-          Tip Top Consultancy Group Ltd has been providing educational products
+          Tip Top Consultancy  has been providing educational products
           and services to children for over 10 years. Our founders, Jane and
           John Smith, started the company after seeing a need for high-quality
           and engaging educational materials that help children develop their

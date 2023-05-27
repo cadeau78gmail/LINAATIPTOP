@@ -36,7 +36,6 @@ const NavBar = () => {
         { name: "Other related services", path: "/services/other" },
       ],
     },
-    { name: "Projects", path: "/projects" },
     { name: "Gallery", path: "/resources" },
     { name: "Contact", path: "/contact-us" },
   ];

@@ -1,6 +1,10 @@
 // import React from "react";
 import { FaFacebook, FaTwitter, FaInstagram } from "react-icons/fa";
 import "./Footer.scss";
+import { IoCall, IoLocationOutline } from "react-icons/io5";
+import { GrMail } from "react-icons/gr";
+import { BsWhatsapp } from "react-icons/bs";
+import { MdLocationOn } from "react-icons/md";
 
 const Footer = () => {
   return (
@@ -43,13 +47,28 @@ const Footer = () => {
               <h3 className="footer__title">Contact Us</h3>
               <ul className="footer__list">
                 <li>
-                  <span>Address:</span> Kimironko Road. KG 24st Kigali Rwanda
+                  <span>
+                    <MdLocationOn />
+                  </span>{" "}
+                  Kimironko Road. KG 24st Kigali Rwanda
                 </li>
                 <li>
-                  <span>Phone:</span> +250 785486343/+250788252005
+                  <span>
+                    <BsWhatsapp />
+                  </span>{" "}
+                  +250 785486343
                 </li>
                 <li>
-                  <span>Email:</span> tiptopbooks2017@gmail.com
+                  <span>
+                    <IoCall />
+                  </span>{" "}
+                  +250 785486343
+                </li>
+                <li>
+                  <span>
+                    <GrMail />
+                  </span>{" "}
+                  tiptopbooks2017@gmail.com
                 </li>
               </ul>
             </div>
