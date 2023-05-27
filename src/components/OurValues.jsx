@@ -5,7 +5,7 @@ const OurValues = () => {
     <section className="our-values">
       <div className="section-header">
         <h2>Our Values</h2>
-        <p>We believe in the following core values:</p>
+        {/* <p>We believe in the following core values:</p> */}
       </div>
       <div className="value-list">
         <div className="value-item">

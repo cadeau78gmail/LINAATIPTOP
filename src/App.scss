@@ -38,7 +38,7 @@
       font-size: 1.5rem;
       margin-bottom: 2rem;
       color: #fff;
-      background-color: #2885f0;
+      background-color: $color-green;
       border-radius: 8px;
 
       padding: 1rem;
@@ -163,7 +163,6 @@
     margin-bottom: 20px;
     text-align: center;
   }
-
   &__description {
     font-size: 18px;
     line-height: 1.6;
@@ -712,6 +711,9 @@ $font-family: "Open Sans", sans-serif;
       &:hover {
         transform: translateY(-10px);
         box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+        background-color: $color-green;
+        color: #fff;
+        
       }
 
       svg {
