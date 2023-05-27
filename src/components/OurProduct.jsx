@@ -11,27 +11,28 @@ const OurProducts = () => {
   const products = [
     {
       image:
-        "https://thereadingresidence.com/wp-content/uploads/2018/11/Best-Book-Series-For-Children-Aged-6-10-Years-Old.png",
-      title: "Tip Top ECD Book Series",
+        "https://res.cloudinary.com/nrob/image/upload/v1685201705/tip%20top%20consultancy/wctjqhdtpsglr9h21xhz.jpg",
+      title: "Books",
       description:
         "Our line of children's books is designed to help young children develop essential skills and knowledge. With fun and engaging stories, these books are perfect for both classroom and home use.",
     },
     {
-      image: "https://m.media-amazon.com/images/I/81jCzGUgG9L.jpg",
+      image:
+        "https://res.cloudinary.com/nrob/image/upload/v1685201705/tip%20top%20consultancy/dcvwbodgitcoggr4mheu.jpg",
       title: "STEM Toys for Kids",
       description:
         "Our STEM toys are designed to encourage children to explore the world of science, technology, engineering, and math. From building sets to coding games, we offer a range of high-quality products that promote creativity and problem-solving skills.",
     },
     {
       image:
-        "https://hips.hearstapps.com/goodhousekeeping-uk/main/embedded/40137/toybox.jpg?crop=1xw:0.5625xh;center,top&resize=1200:*",
+        "https://res.cloudinary.com/nrob/image/upload/v1685201865/tip%20top%20consultancy/lojrhqrdaing6vvakqeo.jpg",
       title: "Indoor Learning Materials",
       description:
         "Our indoor learning materials are designed to help young children learn and explore in a safe and fun environment. From building blocks to puzzles, we offer a range of high-quality products that promote early childhood development.",
     },
     {
       image:
-        "https://media.istockphoto.com/id/1168751158/photo/kids-playground-equipment-in-public-park.jpg?s=612x612&w=0&k=20&c=yAnaGpmdoj76bnQ99td5aCqf6kusqo1O1i3Q-oPsUvA=",
+        "https://res.cloudinary.com/nrob/image/upload/v1685203447/tip%20top%20consultancy/j3mdkvpgvfohxldrrobu.jpg",
       title: "Outdoor Playing Materials",
       description:
         "Our outdoor playing materials are designed to encourage physical activity and exploration. From balls to jump ropes, we offer a range of high-quality products that promote gross motor skills and outdoor play.",

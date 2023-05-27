@@ -41,6 +41,21 @@ const data = [
         src: "https://res.cloudinary.com/nrob/image/upload/v1685181318/tip%20top%20consultancy/books/rcb2ph1xemdfa4cb8fve.png",
         alt: "books",
       },
+      {
+        id: 7,
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685181319/tip%20top%20consultancy/books/cdmie2urpyzjh9b4lblq.png",
+        alt: "books",
+      },
+      {
+        id: 8,
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685181318/tip%20top%20consultancy/books/c7e9fm8v5jlr22kbdmjp.png",
+        alt: "books",
+      },
+      {
+        id: 9,
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685181318/tip%20top%20consultancy/books/p0ecvhmlxrtp0xsllavf.png",
+        alt: "books",
+      },
     ],
   },
   {
@@ -51,7 +66,7 @@ const data = [
     images: [
       {
         id: 1,
-        src: "https://res.cloudinary.com/nrob/image/upload/v1685186678/tip%20top%20consultancy/toys/dpfeabnogafhpm5i4owe.jpg",
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685186679/tip%20top%20consultancy/toys/g0wifh6otxl1fw1fxad1.png",
         alt: "Toys",
       },
       {
@@ -77,6 +92,51 @@ const data = [
       {
         id: 6,
         src: "https://res.cloudinary.com/nrob/image/upload/v1685186677/tip%20top%20consultancy/toys/ioinnojfnlz4suqa8eta.webp",
+        alt: "Toys",
+      },
+      {
+        id: 7,
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685186679/tip%20top%20consultancy/toys/oq2hvmbma0qsqq9yi3mq.jpg",
+        alt: "Toys",
+      },
+      {
+        id: 8,
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685186676/tip%20top%20consultancy/toys/iqakmn9gwlryi7khbqgx.jpg",
+        alt: "Toys",
+      },
+      {
+        id: 9,
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685186676/tip%20top%20consultancy/toys/iph239e4ijt4j4gv5qvb.jpg",
+        alt: "Toys",
+      },
+      {
+        id: 10,
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685186678/tip%20top%20consultancy/toys/yjwmhyiowotbtgxbfoqk.jpg",
+        alt: "Toys",
+      },
+      {
+        id: 11,
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685186676/tip%20top%20consultancy/toys/fkuibm4qyvxoy4t1r5q0.jpg",
+        alt: "Toys",
+      },
+      {
+        id: 12,
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685186677/tip%20top%20consultancy/toys/xcxfakmfswbrkmsikioi.jpg",
+        alt: "Toys",
+      },
+      {
+        id: 13,
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685186677/tip%20top%20consultancy/toys/dmqdcawu4laes85j1pdw.jpg",
+        alt: "Toys",
+      },
+      {
+        id: 14,
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685186678/tip%20top%20consultancy/toys/iywlq0alz4eg8oog7bkh.jpg",
+        alt: "Toys",
+      },
+      {
+        id: 15,
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685186676/tip%20top%20consultancy/toys/qyn3mf5iutez472ssaeo.jpg",
         alt: "Toys",
       },
     ],
@@ -132,7 +192,7 @@ const data = [
       },
       {
         id: 2,
-        src: "https://res.cloudinary.com/nrob/image/upload/v1685187122/tip%20top%20consultancy/services/a1ob6vhsfiyrfxk6lrmh.jpg",
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685187123/tip%20top%20consultancy/services/b4um7t7djzaa2jmlsv4b.jpg",
         alt: "Consultancy services",
       },
       {

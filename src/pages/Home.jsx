@@ -25,7 +25,7 @@ const Home = () => {
   return (
     <div>
       <Hero />
-      <AboutUs />
+      {/* <AboutUs /> */}
       <Product />
     </div>
   );

@@ -10,13 +10,18 @@ const AboutUs = () => {
     <div>
       <HeroSection
         title="About Us"
-        subtitle="At Tip Top Consultancy Group, we are passionate about helping businesses achieve their goals. Our team of experts has years of experience in consulting and we are committed to providing customized solutions that meet our clients' unique needs. We believe that by working together, we can create a brighter future for businesses of all sizes. Contact us today to learn more about how we can help your business succeed."
+        subtitle="At Tip Top, we offer educational products and services to help
+          children to develop their emotional habits, creativity, and growth.
+          Our exciting child-friendly workbooks, readers, toys, and other
+          education consultancy services are designed to provide unparalleled
+          learning outcomes and experiences to children including their
+          families."
         backgroundImage="https://res.cloudinary.com/nrob/image/upload/v1683698682/tip%20top%20consultancy/fr70ie1tparva35opik8.jpg"
       />
       {/* <Introduction /> */}
       <CompanyHistory />
       {/* <OurMission /> */}
-      
+
       <OurValues />
       {/* <Team /> */}
     </div>

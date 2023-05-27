@@ -9,6 +9,7 @@ import {
 } from "react-icons/fa";
 import { useForm } from "react-hook-form";
 import HeroSection from "../components/HeroSection";
+import { BsWhatsapp } from "react-icons/bs";
 // import "./ContactUs.css";
 
 const ContactUs = () => {
@@ -17,7 +18,11 @@ const ContactUs = () => {
     handleSubmit,
     formState: { errors },
   } = useForm();
-  const onSubmit = (data) => console.log(data);
+  const onSubmit = (data) => {
+    const mailtoLink = `mailto:robertwilly668@gmail.com?subject=Contact Form Submission&body=Name: ${data.name}%0D%0AEmail: ${data.email}%0D%0AMessage: ${data.message}`;
+    console.log(data);
+    window.location.href = mailtoLink;
+  };
 
   // const defaultCenter = {
   //   lat: 37.7749,
@@ -34,6 +39,7 @@ const ContactUs = () => {
 
       <div className="contact-us-container">
         <div className="contact-us-info">
+          <div></div>
           <div className="contact-us-section">
             <FaMapMarkerAlt className="contact-us-icon" />
             <p>Kimironko Road. KG 24st Kigali Rwanda</p>
@@ -42,14 +48,20 @@ const ContactUs = () => {
             <FaEnvelope className="contact-us-icon" />
             <p>
               <a href="mailto:info@tiptopconsultancy.com">
-                info@tiptopconsultancy.com
+                tiptopconsultancy2@gmail.com
               </a>
+            </p>
+          </div>
+          <div className="contact-us-section">
+            <BsWhatsapp className="contact-us-icon" />
+            <p>
+              <a href="tel:+11234567890">+250785486343</a>
             </p>
           </div>
           <div className="contact-us-section">
             <FaPhone className="contact-us-icon" />
             <p>
-              <a href="tel:+11234567890">+250 785-486-343 / +250 788-252-005</a>
+              <a href="tel:+11234567890">+250788252005</a>
             </p>
           </div>
           <div className="contact-us-section">
@@ -71,7 +83,7 @@ const ContactUs = () => {
         </div>
 
         <div className="contact-us-form-container">
-          <h2>Contact Us</h2>
+          <h2>Get in Touch</h2>
           <form onSubmit={handleSubmit(onSubmit)}>
             <div className="form-row">
               <input
@@ -80,7 +92,7 @@ const ContactUs = () => {
                 {...register("name", { required: true })}
               />
               {errors.name && (
-                <span className="form-error">This field is required</span>
+                <span className="form-error">Name is required</span>
               )}
             </div>
             <div className="form-row">
@@ -93,7 +105,7 @@ const ContactUs = () => {
                 })}
               />
               {errors.email && errors.email.type === "required" && (
-                <span className="form-error">This field is required</span>
+                <span className="form-error">Email is required</span>
               )}
               {errors.email && errors.email.type === "pattern" && (
                 <span className="form-error">Invalid email address</span>
@@ -105,7 +117,7 @@ const ContactUs = () => {
                 {...register("message", { required: true })}
               />
               {errors.message && (
-                <span className="form-error">This field is required</span>
+                <span className="form-error">Message is required</span>
               )}
             </div>
             <div className="form-row">

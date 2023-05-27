@@ -36,10 +36,10 @@ const Footer = () => {
                   <a href="/services">Services</a>
                 </li>
                 <li>
-                  <a href="/about">About Us</a>
+                  <a href="/about-us">About Us</a>
                 </li>
                 <li>
-                  <a href="/contact">Contact Us</a>
+                  <a href="/contact-us">Contact Us</a>
                 </li>
               </ul>
             </div>
@@ -56,19 +56,19 @@ const Footer = () => {
                   <span>
                     <BsWhatsapp />
                   </span>{" "}
-                  +250 785486343
+                  +250785486343
                 </li>
                 <li>
                   <span>
                     <IoCall />
                   </span>{" "}
-                  +250 785486343
+                  +250788252005
                 </li>
                 <li>
                   <span>
                     <GrMail />
                   </span>{" "}
-                  tiptopbooks2017@gmail.com
+                  tiptopconsultancy2@gmail.com
                 </li>
               </ul>
             </div>

@@ -4,13 +4,15 @@ import ImageGrid from "./ImageGrid";
 
 const InfoCard = ({ title, description, images }) => {
   return (
-    <div className="info-card">
-      <div className="header">
-        <h2 className="info-card__title">{title}</h2>
-        <p className="info-card__description">{description}</p>
+    <>
+      <div className="info-card">
+        <div className="header">
+          <h2 className="info-card__title">{title}</h2>
+          <p className="info-card__description">{description}</p>
+        </div>
       </div>
       <ImageGrid images={images} />
-    </div>
+    </>
   );
 };
 

@@ -3,7 +3,6 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import AboutUs from "./pages/AboutUs";
 import Services from "./pages/Services";
-import Projects from "./pages/Projects";
 import Resources from "./pages/Resources";
 import ContactUs from "./pages/ContactUs";
 import Shared from "./components/common/Shared";
