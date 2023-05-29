@@ -19,12 +19,12 @@ const Footer = () => {
                   alt="Tip Top Consultancy Group"
                 />
               </div>
-              <p className="footer__text">
+              {/* <p className="footer__text">
                 Tip Top Consultancy offers professional consulting services to
                 businesses of all sizes. Our team of experts has extensive
                 experience helping companies improve their operations and
                 increase their profitability.
-              </p>
+              </p> */}
             </div>
             <div className="footer__item">
               <h3 className="footer__title">Quick Links</h3>
@@ -100,7 +100,7 @@ const Footer = () => {
           <div className="footer__content">
             <div className="footer__item">
               <p className="footer__copy">
-                © {new Date().getFullYear()} Tip Top Consultancy Group. All
+                © {new Date().getFullYear()} Tip Top Consultancy. All
                 rights reserved.
               </p>
             </div>

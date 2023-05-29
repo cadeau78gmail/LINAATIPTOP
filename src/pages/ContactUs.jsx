@@ -33,7 +33,7 @@ const ContactUs = () => {
     <>
       <HeroSection
         title="Contact Us"
-        subtitle="We'd love to hear from you at Tip Top Consultancy Group. Our team of experts is here to answer any questions you may have and help you achieve your business goals. Contact us today to schedule a consultation or to learn more about our services. We look forward to working with you!"
+        subtitle="We'd love to hear from you at Tip Top Consultancy. Our team of experts is here to answer any questions you may have and help you achieve your business goals. Contact us today to schedule a consultation or to learn more about our services. We look forward to working with you!"
         backgroundImage="https://res.cloudinary.com/nrob/image/upload/v1683698682/tip%20top%20consultancy/dtrcyd2vksrlwgb4zzaf.jpg"
       />
 
