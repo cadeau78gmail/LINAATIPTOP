@@ -66,12 +66,12 @@ const data = [
     images: [
       {
         id: 1,
-        src: "https://res.cloudinary.com/nrob/image/upload/v1685186679/tip%20top%20consultancy/toys/g0wifh6otxl1fw1fxad1.png",
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685186676/tip%20top%20consultancy/toys/t78ldaralz1fa2epsjgy.jpg",
         alt: "Toys",
       },
       {
         id: 2,
-        src: "https://res.cloudinary.com/nrob/image/upload/v1685186678/tip%20top%20consultancy/toys/t4etodexjq5mtdodmm3o.jpg",
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685186676/tip%20top%20consultancy/toys/qyn3mf5iutez472ssaeo.jpg",
         alt: "Toys",
       },
       {
@@ -149,32 +149,32 @@ const data = [
     images: [
       {
         id: 1,
-        src: "https://res.cloudinary.com/nrob/image/upload/v1685188717/tip%20top%20consultancy/charts/e4o2swksttbi58ad0nvq.jpg",
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685442504/tip%20top%20consultancy/charts/okpsomvbtfusxukiizua.jpg",
         alt: "Charts and Flashcards",
       },
       {
         id: 2,
-        src: "https://res.cloudinary.com/nrob/image/upload/v1685188446/tip%20top%20consultancy/charts/ocqqjwboxowgxavqouyx.webp",
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685442503/tip%20top%20consultancy/charts/u3pxexlhciuws4bl4w8l.jpg",
         alt: "Charts and Flashcards",
       },
       {
         id: 3,
-        src: "https://res.cloudinary.com/nrob/image/upload/v1685188395/tip%20top%20consultancy/charts/vvbjdvipi65hlpazq1nk.webp",
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685442504/tip%20top%20consultancy/charts/iru7ewnnvvnciymkwz6z.jpg",
         alt: "Charts and Flashcards",
       },
       {
         id: 4,
-        src: "https://res.cloudinary.com/nrob/image/upload/v1685188543/tip%20top%20consultancy/charts/uao0kyp3oeuusi40wlfm.png",
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685442504/tip%20top%20consultancy/charts/tlw0p0elwohsjcu8nstp.jpg",
         alt: "Charts and Flashcards",
       },
       {
         id: 5,
-        src: "https://res.cloudinary.com/nrob/image/upload/v1685188446/tip%20top%20consultancy/charts/re3sajajhbiowkqu4tm1.webp",
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685442504/tip%20top%20consultancy/charts/pp3efjq7jmvoyrxfupqv.jpg",
         alt: "Charts and Flashcards",
       },
       {
         id: 6,
-        src: "https://res.cloudinary.com/nrob/image/upload/v1685188543/tip%20top%20consultancy/charts/h0kajwdc1fwcm9esnjcs.png",
+        src: "https://res.cloudinary.com/nrob/image/upload/v1685442503/tip%20top%20consultancy/charts/tj3cdqve1zeechfe2h3e.jpg",
         alt: "Charts and Flashcards",
       },
     ],

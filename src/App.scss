@@ -1,14 +1,29 @@
 @use "./style/forward" as *;
 
+.text-desc {
+  p {
+    font-size: 1.3rem;
+    // display: none;
+    color: #fff;
+    background-color: $bg-hello;
+    border-radius: 8px;
+    width: 80%;
+    padding: 1rem;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    @media (max-width: 760px) {
+      width: 95%;
+    }
+  }
+}
 .hero {
   height: 100vh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
-  background-color: #c49d63;
+  background-color: white;
   position: relative;
-
+  // padding-bottom: 4rem;
   &:before {
     content: "";
     position: absolute;
@@ -19,59 +34,60 @@
     background-image: url("https://res.cloudinary.com/nrob/image/upload/v1685181964/tip%20top%20consultancy/ilbxiaktov3g8w3rpvqd.png");
     background-size: cover;
     background-position: center;
-    opacity: 0.7;
+    opacity: 1;
+    @media (max-width: 760px) {
+      background-size: cover;
+    }
   }
 
   .hero-content {
-    text-align: center;
+    // text-align: center;
     z-index: 1;
-    width: 80%;
-
+    width: 0%;
+    // border: 1px solid;
+    // border: 1px solid;
+    display: none;
+    padding: 1rem;
+    // padding-bottom: 0.3rem;a
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
     h1 {
       font-size: 4rem;
+      text-align: center;
       margin-bottom: 1.5rem;
-      color: #fff;
+      display: none;
+      // color: $color-green;
       text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+      @media (max-width: 760px) {
+        // display: flex;
+      }
     }
 
     p {
-      font-size: 1.5rem;
-      margin-bottom: 2rem;
+      font-size: 1.3rem;
+      // display: none;
       color: #fff;
-      background-color: $color-green;
+      background-color: $bg-hello;
       border-radius: 8px;
 
       padding: 1rem;
       text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
     }
-
-    button {
-      padding: 1rem 2rem;
-      font-size: 1.2rem;
-      background-color: #fff;
-      color: #222;
-      border: none;
-      border-radius: 50px;
-      transition: all 0.3s ease-in-out;
-
-      &:hover {
-        background-color: #222;
-        color: #fff;
-        cursor: pointer;
-      }
-    }
   }
 
   @media screen and (max-width: 768px) {
-    height: auto;
+    height: 50vh;
     .hero-content {
-      padding: 2rem 0;
+      padding: 2rem 1rem;
+      width: 100%;
       h1 {
-        font-size: 3rem;
+        font-size: 2rem;
       }
 
       p {
-        font-size: 1.2rem;
+        font-size: 1rem;
       }
 
       button {
@@ -84,7 +100,7 @@
 
 .hero-section {
   position: relative;
-  height: 60vh;
+  height: 70vh;
   background-size: cover;
   background-position: center;
   display: flex;
@@ -118,6 +134,10 @@
       font-size: 1.2rem;
       margin-top: 0;
       width: 70%;
+      background-color: $bg-hello;
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
       color: white;
     }
   }
@@ -127,12 +147,13 @@
     padding: 2rem 0;
 
     &-content {
+      padding: 1rem;
       h1 {
         font-size: 2.5rem;
       }
 
       p {
-        font-size: 1.2rem;
+        font-size: 1 rem;
         width: 100%;
         padding: 1rem;
       }
@@ -269,12 +290,6 @@
     padding: 1rem;
   }
 }
-
-$primary-color: #0366d6;
-// $secondary-color: #f7f7f7;
-$dark-color: #2e2e2e;
-$light-color: #f1f1f1;
-$font-family: "Open Sans", sans-serif;
 
 .about {
   background-color: $color-white;
@@ -493,7 +508,7 @@ $font-family: "Open Sans", sans-serif;
     margin-bottom: 50px;
 
     h2 {
-      font-size: 36px;
+      @include h2;
       font-weight: 600;
       margin-bottom: 10px;
       color: #333;
@@ -603,8 +618,7 @@ $font-family: "Open Sans", sans-serif;
     margin-bottom: 40px;
 
     h2 {
-      font-size: 36px;
-      font-weight: 700;
+      @include h2;
       margin-bottom: 20px;
       color: $color-yellow;
     }
@@ -680,9 +694,7 @@ $font-family: "Open Sans", sans-serif;
     margin-bottom: 40px;
 
     h2 {
-      font-size: 36px;
-      margin-bottom: 20px;
-      color: $color-yellow;
+      @include h2;
     }
 
     p {
@@ -721,6 +733,7 @@ $font-family: "Open Sans", sans-serif;
 
       h3 {
         font-size: 24px;
+        color: $color-yellow;
         margin-bottom: 10px;
       }
 
@@ -835,6 +848,86 @@ $font-family: "Open Sans", sans-serif;
     .testimonial-card {
       margin: 2rem;
       max-width: 100%;
+    }
+  }
+}
+
+.our-partners {
+  text-align: center;
+  padding: 2rem;
+
+  h2 {
+    font-size: 2.5rem;
+    // display: none;
+    margin-bottom: 4rem;
+    color: $color-yellow;
+
+    @media (max-width: 760px) {
+      font-size: 2rem;
+    }
+  }
+
+  .partner-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    .partner-logo {
+      display: inline-block;
+      margin: 10px;
+      cursor: pointer;
+      position: relative;
+      transition: transform 0.3s ease;
+
+      &:hover {
+        transform: scale(1.1);
+      }
+
+      img {
+        max-width: 200px;
+        max-height: 90px;
+        border-radius: 8px;
+      }
+
+      .partner-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.4);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        border-radius: 8px;
+        transition: opacity 0.3s ease;
+
+        span {
+          color: #fff;
+          font-size: 14px;
+          font-weight: bold;
+          // text-transform: uppercase;
+          padding: 10px 20px;
+          border: 1px solid #fff;
+          border-radius: 4px;
+        }
+      }
+
+      &:hover .partner-overlay {
+        opacity: 1;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .partner-list {
+    flex-direction: column;
+    align-items: center;
+
+    .partner-logo {
+      margin: 10px 0;
     }
   }
 }
@@ -1053,9 +1146,7 @@ $font-family: "Open Sans", sans-serif;
     margin-bottom: 60px;
 
     h2 {
-      font-size: 36px;
-      color: $color-yellow;
-      margin-bottom: 10px;
+      @include h2;
     }
 
     p {
@@ -1129,9 +1220,7 @@ $font-family: "Open Sans", sans-serif;
   padding: 60px 0;
   text-align: center;
   h2 {
-    font-size: 2.5rem;
-    margin: 0;
-    color: $color-yellow;
+    @include h2;
   }
   p {
     font-size: 18px;
@@ -1205,9 +1294,6 @@ $font-family: "Open Sans", sans-serif;
 @media (max-width: 767px) {
   .our-products {
     padding: 40px 0;
-    h2 {
-      font-size: 24px;
-    }
     p {
       font-size: 16px;
     }
@@ -1219,47 +1305,133 @@ $font-family: "Open Sans", sans-serif;
   }
 }
 
-.company-history {
-  background-color: #f8f8f8;
-  padding: 80px 0;
+.our-history-container {
+  // max-width: 1000px;
+  margin: auto;
+  @include flex;
+  flex-direction: column;
+  padding: 40px 20px;
 
-  &__title {
-    font-size: 36px;
-    font-weight: bold;
-    text-align: center;
-    margin-bottom: 30px;
-    color: $color-yellow;
+  h2 {
+    @include h2;
+  }
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    width: 90%;
   }
 
-  &__description {
-    font-size: 18px;
-    line-height: 1.5;
-    margin-bottom: 30px;
+  .history-item {
+    display: flex;
+    // flex-direction: column;
+    width: 48%;
+    align-items: flex-start;
+    margin-bottom: 40px;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+
+    .history-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: $color-white;
+      // width: 60px;
+      // height: 60px;
+      background-color: $color-buttons;
+      border-radius: 50%;
+      margin-right: 20px;
+      padding: 8px;
+      transition: background-color 0.3s ease-in-out;
+
+      svg {
+        color: white;
+      }
+    }
+
+    .history-content {
+      flex-grow: 1;
+      text-align: left;
+
+      h3 {
+        font-size: 1.5rem;
+        color: $color-yellow;
+        margin-bottom: 10px;
+        transition: color 0.3s ease-in-out;
+
+        &:hover {
+          color: darken($color-yellow, 10%);
+        }
+      }
+
+      p {
+        margin-bottom: 15px;
+        line-height: 1.6;
+        font-size: 1.1rem;
+        color: $color-green;
+        transition: color 0.3s ease-in-out;
+
+        &:hover {
+          color: darken($color-green, 10%);
+        }
+      }
+    }
   }
 
-  .container {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 0 15px;
+  @media screen and (max-width: 768px) {
+    .history-item {
+      flex-direction: column;
+      align-items: center;
+      width: 98%;
+      text-align: center;
+      margin-bottom: 30px;
+
+      .history-icon {
+        margin-right: 0;
+        margin-bottom: 20px;
+      }
+      .history-content {
+        text-align: center;
+      }
+    }
   }
 }
 
 .contact-us-container {
-  @include flex;
-  flex-direction: row-reverse;
+  @include grid($column: 2);
   background-color: white;
   padding: 2rem;
   justify-content: center;
   align-items: center;
   font-family: Arial, sans-serif;
+  @media (max-width: 760px) {
+    @include grid($column: 1);
+  }
 }
 
 .contact-us-info {
   width: 100%;
-  flex-basis: 50%;
-
   height: 100%;
   padding-left: 2rem;
+  .con {
+    @include grid($column: 2);
+    
+    @media (max-width: 1024px) {
+      @include grid($column: 1);
+    }
+    margin-top: 6rem;
+    strong {
+      color: $bg-hello;
+      margin: 2rem 0;
+    }
+  }
   // flex-direction: column;
   p {
     display: flex;
@@ -1270,12 +1442,13 @@ $font-family: "Open Sans", sans-serif;
 .contact-us-section {
   display: flex;
   align-items: center;
-  margin-bottom: 20px;
+  margin-top: 1rem;
+  // margin-bottom: 20px;
 }
 .contact-us-icon {
   font-size: 24px;
   margin-right: 10px;
-  color: green;
+  color: $bg-hello;
 }
 
 .contact-us-form-container {

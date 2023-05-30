@@ -3,9 +3,6 @@ import {
   FaEnvelope,
   FaPhone,
   FaFacebookSquare,
-  FaTwitterSquare,
-  FaLinkedin,
-  FaClock,
 } from "react-icons/fa";
 import { useForm } from "react-hook-form";
 import HeroSection from "../components/HeroSection";
@@ -33,55 +30,11 @@ const ContactUs = () => {
     <>
       <HeroSection
         title="Contact Us"
-        subtitle="We'd love to hear from you at Tip Top Consultancy. Our team of experts is here to answer any questions you may have and help you achieve your business goals. Contact us today to schedule a consultation or to learn more about our services. We look forward to working with you!"
+        subtitle="We'd love to hear from you at Tip Top Consultancy. Our team of experts is here to answer any question you may have and help you to achieve your business goals. Contact us today to schedule a consultation for more about our services. We look forward to corporate with you."
         backgroundImage="https://res.cloudinary.com/nrob/image/upload/v1683698682/tip%20top%20consultancy/dtrcyd2vksrlwgb4zzaf.jpg"
       />
 
       <div className="contact-us-container">
-        <div className="contact-us-info">
-          <div></div>
-          <div className="contact-us-section">
-            <FaMapMarkerAlt className="contact-us-icon" />
-            <p>Kimironko Road. KG 24st Kigali Rwanda</p>
-          </div>
-          <div className="contact-us-section">
-            <FaEnvelope className="contact-us-icon" />
-            <p>
-              <a href="mailto:info@tiptopconsultancy.com">
-                tiptopconsultancy2@gmail.com
-              </a>
-            </p>
-          </div>
-          <div className="contact-us-section">
-            <BsWhatsapp className="contact-us-icon" />
-            <p>
-              <a href="tel:+11234567890">+250785486343</a>
-            </p>
-          </div>
-          <div className="contact-us-section">
-            <FaPhone className="contact-us-icon" />
-            <p>
-              <a href="tel:+11234567890">+250788252005</a>
-            </p>
-          </div>
-          <div className="contact-us-section">
-            <FaClock className="contact-us-icon" />
-            <p>Monday - Friday: 9am - 5pm</p>
-          </div>
-          <div className="contact-us-section">
-            <FaFacebookSquare className="contact-us-icon" />
-            <p>Tiptop Consultancy</p>
-          </div>
-          <div className="contact-us-section">
-            <FaTwitterSquare className="contact-us-icon" />
-            <p>@tiptopconsult</p>
-          </div>
-          <div className="contact-us-section">
-            <FaLinkedin className="contact-us-icon" />
-            <p>Tiptop Consultancy</p>
-          </div>
-        </div>
-
         <div className="contact-us-form-container">
           <h2>Get in Touch</h2>
           <form onSubmit={handleSubmit(onSubmit)}>
@@ -124,6 +77,103 @@ const ContactUs = () => {
               <button type="submit">Send Message</button>
             </div>
           </form>
+        </div>
+
+        <div className="contact-us-info">
+          <div className="con">
+            <div className="contact1">
+              <div>
+                <strong>Entebbe, Uganda</strong>
+              </div>
+              <div className="contact-us-section">
+                <FaMapMarkerAlt className="contact-us-icon" />
+                <p>
+                  {" "}
+                  Entebbe road - Katabi, <br /> Opp Air -force Barracks
+                </p>
+              </div>
+              <div className="contact-us-section">
+                <FaEnvelope className="contact-us-icon" />
+                <p>
+                  <a href="mailto:info@tiptopconsultancy.com">
+                    tiptopconsultancy2@gmail.com
+                  </a>
+                </p>
+              </div>
+              <div className="contact-us-section">
+                <BsWhatsapp className="contact-us-icon" />
+                <p>
+                  <a href="tel:+11234567890">
+                    {" "}
+                    +256706438476
+                    <br /> +250785486343
+                  </a>
+                </p>
+              </div>
+              <div className="contact-us-section">
+                <FaPhone className="contact-us-icon" />
+                <p>
+                  <a href="tel:+11234567890"> +256706438476</a>
+                </p>
+              </div>
+              {/* <div className="contact-us-section">
+            <FaClock className="contact-us-icon" />
+            <p>Monday - Friday: 9am - 5pm</p>
+          </div> */}
+              <div className="contact-us-section">
+                <FaFacebookSquare className="contact-us-icon" />
+                <p>TIP TOP BOOK SUPPLIERS LTD</p>
+              </div>
+            </div>
+            <div className="contact1">
+              <div>
+                <strong>Kigali, Rwanda</strong>
+              </div>
+              <div className="contact-us-section">
+                <FaMapMarkerAlt className="contact-us-icon" />
+                <p>
+                  {" "}
+                  Kimironko Road. <br />
+                  Opp REB(NCDC)
+                </p>
+              </div>
+              <div className="contact-us-section">
+                <FaEnvelope className="contact-us-icon" />
+                <p>
+                  <a href="mailto:info@tiptopconsultancy.com">
+                    tiptopconsultancy2@gmail.com
+                  </a>
+                </p>
+              </div>
+              <div className="contact-us-section">
+                <BsWhatsapp className="contact-us-icon" />
+                <p>
+                  <a href="tel:+11234567890">
+                    {" "}
+                    +250785486343 <br /> +256706438476
+                  </a>
+                </p>
+              </div>
+              <div className="contact-us-section">
+                <FaPhone className="contact-us-icon" />
+                <p>
+                  <a href="tel:+11234567890">+250788252005</a>
+                </p>
+              </div>
+              {/* <div className="contact-us-section">
+            <FaClock className="contact-us-icon" />
+            <p>Monday - Friday: 9am - 5pm</p>
+          </div> */}
+            </div>
+            {/* <div className="contact-us-section">
+            <FaTwitterSquare className="contact-us-icon" />
+            <p>@tiptopconsult</p>
+          </div> */}
+            {/* <div className="contact-us-section">
+            <FaLinkedin className="contact-us-icon" />
+            <p>Tiptop Consultancy</p>
+          </div> */}
+          </div>
         </div>
       </div>
     </>

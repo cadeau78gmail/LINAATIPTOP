@@ -4,6 +4,7 @@ import Introduction from "../components/Introduction";
 import OurMission from "../components/OurMission";
 import OurValues from "../components/OurValues";
 import Team from "../components/Team";
+import OurPartners from "../components/OurPartners";
 
 const AboutUs = () => {
   return (
@@ -23,6 +24,7 @@ const AboutUs = () => {
       {/* <OurMission /> */}
 
       <OurValues />
+      {/* <OurPartners /> */}
       {/* <Team /> */}
     </div>
   );

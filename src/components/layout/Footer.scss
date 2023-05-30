@@ -19,8 +19,8 @@ $secondary-color: #999;
   color: $color-white;
 
   img {
-    width: 15rem;
-    height: 15rem;
+    width: 12rem;
+    // height: 15rem;
     border-radius: 8px;
   }
   // Add responsiveness
@@ -35,6 +35,7 @@ $secondary-color: #999;
 
     .footer__content {
       @include grid($column: 4);
+      grid-template-columns: 1fr 1fr 2fr 1fr;
 
       .footer__item {
         @include flex(
@@ -69,7 +70,7 @@ $secondary-color: #999;
             $align: flex-start
           );
           //   margin-bottom: 10px;
-          text-transform: uppercase;
+          text-transform: capitalize;
         }
 
         .footer__list {
@@ -78,11 +79,18 @@ $secondary-color: #999;
           padding: 0;
           display: flex;
           gap: 0.5rem;
+          justify-content: center;
+          // align-items: center;
           flex-direction: column;
-
+          h4 {
+            color: $color-yellow;
+            font-size: small;
+            padding: 0.1rem 0;
+            padding-top: 0;
+          }
           li {
-            margin-bottom: 5px;
-
+            // margin-bottom: 10px;
+            font-size: 14px;
             span {
               // color: $color-yellow;
               font-weight: bold;
@@ -101,7 +109,9 @@ $secondary-color: #999;
             }
           }
         }
-
+        .contact-details {
+          @include grid($column: 2);
+        }
         .footer__social-media {
           list-style: none;
           @include flex(
@@ -144,9 +154,9 @@ $secondary-color: #999;
       }
     }
   }
-  @media (max-width:760px) {
-    &{
-        padding:1rem;
+  @media (max-width: 760px) {
+    & {
+      padding: 1rem;
     }
   }
 }

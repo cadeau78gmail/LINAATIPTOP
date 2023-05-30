@@ -11,30 +11,10 @@ const NavBar = () => {
     {
       name: "About",
       path: "/about-us",
-      subLinks: [
-        { name: "Company history and background", path: "/about-us/history" },
-        { name: "Meet the team", path: "/about-us/team" },
-        { name: "Our philosophy and approach", path: "/about-us/philosophy" },
-        { name: "Testimonials from clients", path: "/about-us/testimonials" },
-        {
-          name: "Press and media coverage",
-          path: "/about-us/media",
-          external: true,
-        },
-        { name: "Video gallery", path: "/about-us/videos" },
-      ],
     },
     {
       name: "Services",
       path: "/services",
-      subLinks: [
-        { name: "Education consultancy services", path: "/services/education" },
-        {
-          name: "Children's books and learning materials",
-          path: "/services/books",
-        },
-        { name: "Other related services", path: "/services/other" },
-      ],
     },
     { name: "Gallery", path: "/resources" },
     { name: "Contact", path: "/contact-us" },
@@ -73,9 +53,10 @@ const NavBar = () => {
       <div className="logo">
         <Link to="/">
           <img
-            src="https://res.cloudinary.com/nrob/image/upload/v1683647458/tip%20top%20consultancy/kq5ut31yob4ogmskmqkf.jpg"
+            src="https://res.cloudinary.com/nrob/image/upload/v1685521829/tip%20top%20consultancy/zmyn7wtr7yauhd8f1bow.jpg"
             alt="logo"
           />
+          <span>Tip top consultancy</span>
         </Link>
       </div>
       <nav className={isOpen ? "nav-animation show" : "nav-animation hide"}>

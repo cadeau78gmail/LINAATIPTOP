@@ -1,5 +1,5 @@
 // import React from "react";
-import { FaFacebook, FaTwitter, FaInstagram } from "react-icons/fa";
+import { FaFacebook, FaTwitter, FaInstagram, FaYoutube } from "react-icons/fa";
 import "./Footer.scss";
 import { IoCall, IoLocationOutline } from "react-icons/io5";
 import { GrMail } from "react-icons/gr";
@@ -45,49 +45,85 @@ const Footer = () => {
             </div>
             <div className="footer__item">
               <h3 className="footer__title">Contact Us</h3>
-              <ul className="footer__list">
-                <li>
-                  <span>
-                    <MdLocationOn />
-                  </span>{" "}
-                  Kimironko Road. KG 24st Kigali Rwanda
-                </li>
-                <li>
-                  <span>
-                    <BsWhatsapp />
-                  </span>{" "}
-                  +250785486343
-                </li>
-                <li>
-                  <span>
-                    <IoCall />
-                  </span>{" "}
-                  +250788252005
-                </li>
-                <li>
-                  <span>
-                    <GrMail />
-                  </span>{" "}
-                  tiptopconsultancy2@gmail.com
-                </li>
-              </ul>
+              <div className="contact-details">
+                <ul className="footer__list">
+                  <h4>Entebbe, Uganda</h4>
+                  <li>
+                    <span>
+                      <MdLocationOn />
+                    </span>{" "}
+                    Entebbe road - Katabi, <br /> Opp Air -force Barracks
+                  </li>
+                  <li>
+                    <span>
+                      <BsWhatsapp />
+                    </span>{" "}
+                    +256 706438476 <br /> +250785486343
+                  </li>
+                  <li>
+                    <span>
+                      <IoCall />
+                    </span>{" "}
+                    +250706438476
+                  </li>
+                  <li>
+                    <span>
+                      <GrMail />
+                    </span>{" "}
+                    tiptopconsultancy2@gmail.com
+                  </li>
+                </ul>
+                <ul className="footer__list">
+                  <h4>Kigali, Rwanda</h4>
+                  <li>
+                    <span>
+                      <MdLocationOn />
+                    </span>{" "}
+                    Kimironko Road. <br />
+                    Opp REB(NCDC)
+                  </li>
+                  <li>
+                    <span>
+                      <BsWhatsapp />
+                    </span>{" "}
+                    +250785486343 <br /> +256706438476
+                  </li>
+                  <li>
+                    <span>
+                      <IoCall />
+                    </span>{" "}
+                    +250788252005
+                  </li>
+                  <li>
+                    <span>
+                      <GrMail />
+                    </span>{" "}
+                    tiptopconsultancy2@gmail.com
+                  </li>
+                </ul>
+              </div>
             </div>
             <div className="footer__item">
               <h3 className="footer__title">Follow Us</h3>
               <ul className="footer__social-media">
                 <li>
-                  <a href="#">
+                  <a href="https://www.facebook.com/groups/1855516344772249/?ref=share">
                     <FaFacebook />
                   </a>
                 </li>
-                <li>
+                {/* <li>
                   <a href="#">
                     <FaTwitter />
                   </a>
-                </li>
-                <li>
+                </li> */}
+                {/* <li>
                   <a href="#">
                     <FaInstagram />
+                  </a>
+                </li> */}
+                <li>
+                  <a href="https://www.youtube.com/@tiptopbooks1400">
+                    <FaYoutube />
                   </a>
                 </li>
               </ul>
@@ -100,8 +136,8 @@ const Footer = () => {
           <div className="footer__content">
             <div className="footer__item">
               <p className="footer__copy">
-                © {new Date().getFullYear()} Tip Top Consultancy. All
-                rights reserved.
+                © {new Date().getFullYear()} Tip Top Consultancy. All rights
+                reserved.
               </p>
             </div>
           </div>

@@ -11,14 +11,14 @@ const OurProducts = () => {
   const products = [
     {
       image:
-        "https://res.cloudinary.com/nrob/image/upload/v1685201705/tip%20top%20consultancy/wctjqhdtpsglr9h21xhz.jpg",
+        "https://res.cloudinary.com/nrob/image/upload/v1685604508/tip%20top%20consultancy/charts/t7dvf5hue7x3hbnunr2u.jpg",
       title: "Books",
       description:
         "Our line of children's books is designed to help young children develop essential skills and knowledge. With fun and engaging stories, these books are perfect for both classroom and home use.",
     },
     {
       image:
-        "https://res.cloudinary.com/nrob/image/upload/v1685201705/tip%20top%20consultancy/dcvwbodgitcoggr4mheu.jpg",
+        "https://res.cloudinary.com/nrob/image/upload/v1685605228/tip%20top%20consultancy/charts/qxqwkzuhohduujoqdgbj.jpg",
       title: "STEM Toys for Kids",
       description:
         "Our STEM toys are designed to encourage children to explore the world of science, technology, engineering, and math. From building sets to coding games, we offer a range of high-quality products that promote creativity and problem-solving skills.",
@@ -32,7 +32,7 @@ const OurProducts = () => {
     },
     {
       image:
-        "https://res.cloudinary.com/nrob/image/upload/v1685203447/tip%20top%20consultancy/j3mdkvpgvfohxldrrobu.jpg",
+        "https://res.cloudinary.com/nrob/image/upload/v1685605265/tip%20top%20consultancy/charts/vj9ts4qn56h4qy3kvxsf.jpg",
       title: "Outdoor Playing Materials",
       description:
         "Our outdoor playing materials are designed to encourage physical activity and exploration. From balls to jump ropes, we offer a range of high-quality products that promote gross motor skills and outdoor play.",

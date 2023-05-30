@@ -3,6 +3,7 @@ import PropTypes from "prop-types";
 import { motion } from "framer-motion";
 import "./ImageGrid.scss";
 import { FaCross, FaTimes } from "react-icons/fa";
+import { LazyLoadImage } from "react-lazy-load-image-component";
 
 const ImageGrid = ({ images }) => {
   const [selectedImage, setSelectedImage] = useState(null);
@@ -26,6 +27,20 @@ const ImageGrid = ({ images }) => {
               className="image-grid__item"
               onClick={() => openModal(src)}
             >
+              <LazyLoadImage
+                alt={image.alt}
+                height={image.height}
+                src={image.src} // use normal <img> attributes as props
+                width={image.width}
+              />{" "}
+              <div className="image-grid__image">
+                {/* <LazyLoadImage
+                  alt={alt}
+                  src={src}
+                  className="image-grid__image"
+                  effect="blur" // use normal <img> attributes as props
+                /> */}
+              </div>
               <img src={src} alt={alt} className="image-grid__image" />
             </div>
           );
@@ -37,7 +52,7 @@ const ImageGrid = ({ images }) => {
           className="modal"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{duration:1}}
+          transition={{ duration: 1 }}
           exit={{ opacity: 0 }}
         >
           <div className="modal__content">
