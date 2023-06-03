@@ -64,7 +64,7 @@ const Footer = () => {
                     <span>
                       <IoCall />
                     </span>{" "}
-                    +250706438476
+                    +256706438476
                   </li>
                   <li>
                     <span>
