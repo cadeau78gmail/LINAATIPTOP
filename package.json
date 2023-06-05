@@ -12,7 +12,6 @@
   "dependencies": {
     "framer-motion": "^10.12.16",
     "google-map-react": "^2.2.0",
-    "node-sass": "^8.0.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-hook-form": "^7.43.9",

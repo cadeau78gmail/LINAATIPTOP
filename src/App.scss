@@ -10,11 +10,13 @@
     width: 80%;
     padding: 1rem;
     text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+
     @media (max-width: 760px) {
       width: 95%;
     }
   }
 }
+
 .hero {
   height: 100vh;
   display: flex;
@@ -23,6 +25,7 @@
   align-items: center;
   background-color: white;
   position: relative;
+
   // padding-bottom: 4rem;
   &:before {
     content: "";
@@ -35,6 +38,7 @@
     background-size: cover;
     background-position: center;
     opacity: 1;
+
     @media (max-width: 760px) {
       background-size: cover;
     }
@@ -53,6 +57,7 @@
     justify-content: space-between;
     flex-direction: column;
     align-items: center;
+
     h1 {
       font-size: 4rem;
       text-align: center;
@@ -60,6 +65,7 @@
       display: none;
       // color: $color-green;
       text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+
       @media (max-width: 760px) {
         // display: flex;
       }
@@ -79,9 +85,11 @@
 
   @media screen and (max-width: 768px) {
     height: 50vh;
+
     .hero-content {
       padding: 2rem 1rem;
       width: 100%;
+
       h1 {
         font-size: 2rem;
       }
@@ -148,6 +156,7 @@
 
     &-content {
       padding: 1rem;
+
       h1 {
         font-size: 2.5rem;
       }
@@ -184,6 +193,7 @@
     margin-bottom: 20px;
     text-align: center;
   }
+
   &__description {
     font-size: 18px;
     line-height: 1.6;
@@ -203,9 +213,11 @@
       margin-bottom: 15px;
     }
   }
+
   @media (max-width: 1024px) {
     padding: 2rem;
   }
+
   @media (max-width: 768px) {
     padding: 1rem;
   }
@@ -286,6 +298,7 @@
       }
     }
   }
+
   @media screen and (max-width: 768px) {
     padding: 1rem;
   }
@@ -294,6 +307,7 @@
 .about {
   background-color: $color-white;
   padding: 2.8rem;
+
   &__heading {
     color: $color-yellow;
     font-size: 3rem;
@@ -325,6 +339,7 @@
     border-radius: $radius;
     color: $color-yellow;
     transition: color 0.3s ease;
+
     &:hover {
       color: $color-white;
       background-color: $color-yellow;
@@ -342,6 +357,7 @@
       // background-color: $color-yellow;
       transform: translateY(-50%);
     }
+
     @media (max-width: 760px) {
       padding: 1rem;
       font-size: 1rem;
@@ -378,6 +394,7 @@
     line-height: 1.5;
     padding: 2rem;
     box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+
     .tabs {
       display: flex;
       flex-direction: column;
@@ -387,30 +404,33 @@
         color: $color-yellow;
         font-size: xx-large;
       }
+
       &_cards {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 2rem;
 
         div {
-          @include flex(
-            $direction: column,
+          @include flex($direction: column,
             $justify: flex-start,
-            $align: flex-start
-          );
+            $align: flex-start);
           padding: 1rem;
           gap: 1rem;
+
           .icon {
             @include flex;
             font-size: 3rem;
           }
+
           h3 {
             font-size: x-large;
             color: $color-yellow;
           }
+
           p {
             font-size: medium;
           }
+
           &:hover {
             background-color: $color-green;
             color: white;
@@ -418,10 +438,12 @@
             transition: all 0.4s ease-in-out;
           }
         }
+
         @media (max-width: 760px) {
           grid-template-columns: repeat(1, 1fr);
         }
       }
+
       ul {
         list-style-type: none;
         flex-direction: column;
@@ -434,16 +456,19 @@
           gap: 1rem;
           // flex-direction: column;
         }
+
         .icon {
           font-size: 2rem;
           color: $color-green;
         }
       }
     }
+
     @media (min-width: 768px) {
       padding: 4rem;
       height: 100%;
     }
+
     .value-proposition {
       display: flex;
       flex-direction: column;
@@ -458,6 +483,7 @@
   &__image {
     height: 100%;
     width: 100%;
+
     img {
       width: 100%;
       height: 100%;
@@ -494,6 +520,7 @@
     }
   }
 }
+
 .our-team {
   padding: 80px 0;
 
@@ -503,6 +530,7 @@
     font-size: 2.5rem;
     margin: 2rem 0;
   }
+
   .section-header {
     text-align: center;
     margin-bottom: 50px;
@@ -608,6 +636,7 @@
     }
   }
 }
+
 // OurMission Component
 
 .our-mission {
@@ -683,6 +712,7 @@
     }
   }
 }
+
 .our-values {
   display: flex;
   flex-direction: column;
@@ -1219,21 +1249,25 @@
   background-color: $color-white;
   padding: 60px 0;
   text-align: center;
+
   h2 {
     @include h2;
   }
+
   p {
     font-size: 18px;
     color: #333;
     margin: 20px auto;
     max-width: 700px;
   }
+
   .products-grid {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     // max-width: 1200px;
     margin: 0 auto;
+
     .product-card {
       background-color: #fff;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
@@ -1244,17 +1278,21 @@
       float: left;
       position: relative;
       transition: all 0.2s ease;
+
       &:hover {
         transform: scale(1.05);
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+
         .product-description {
           opacity: 1;
           bottom: 0;
         }
       }
+
       .product-image {
         height: 400px;
         width: 100%;
+
         img {
           max-width: 100%;
           max-height: 100%;
@@ -1262,18 +1300,21 @@
           margin: 0 auto;
           transition: all 0.2s ease;
         }
+
         &:hover {
           img {
             transform: scale(1.1);
           }
         }
       }
+
       .product-title {
         font-size: 22px;
         font-weight: bold;
         margin: 20px;
         color: $color-yellow;
       }
+
       .product-description {
         position: absolute;
         bottom: -40px;
@@ -1294,9 +1335,11 @@
 @media (max-width: 767px) {
   .our-products {
     padding: 40px 0;
+
     p {
       font-size: 16px;
     }
+
     .products-grid {
       .product-card {
         width: 100%;
@@ -1315,6 +1358,7 @@
   h2 {
     @include h2;
   }
+
   .cards {
     display: flex;
     flex-wrap: wrap;
@@ -1397,6 +1441,7 @@
         margin-right: 0;
         margin-bottom: 20px;
       }
+
       .history-content {
         text-align: center;
       }
@@ -1405,14 +1450,38 @@
 }
 
 .contact-us-container {
-  @include grid($column: 2);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 100%;
   background-color: white;
   padding: 2rem;
   justify-content: center;
   align-items: center;
   font-family: Arial, sans-serif;
-  @media (max-width: 760px) {
-    @include grid($column: 1);
+
+  @media(max-width: 1024px) {
+    grid-template-columns: 2fr 1fr;
+  }
+
+  @media(max-width: 760px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 6rem;
+
+  @media(max-width:1024px) {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 2rem;
+  }
+
+  strong {
+    color: $bg-hello;
+    margin: 2rem 0;
   }
 }
 
@@ -1420,19 +1489,10 @@
   width: 100%;
   height: 100%;
   padding-left: 2rem;
-  .con {
-    @include grid($column: 2);
-    
-    @media (max-width: 1024px) {
-      @include grid($column: 1);
-    }
-    margin-top: 6rem;
-    strong {
-      color: $bg-hello;
-      margin: 2rem 0;
-    }
-  }
-  // flex-direction: column;
+
+  display: flex;
+  flex-direction: column;
+
   p {
     display: flex;
     gap: 0.4rem;
@@ -1445,6 +1505,7 @@
   margin-top: 1rem;
   // margin-bottom: 20px;
 }
+
 .contact-us-icon {
   font-size: 24px;
   margin-right: 10px;
@@ -1456,36 +1517,42 @@
   flex-direction: column;
   // align-items: center;
   gap: 1rem;
-  flex-basis: 50%;
   padding: 2rem;
   width: 80%;
+
   h2 {
     color: $color-buttons;
     font-size: 2rem;
     padding: 1rem 0;
   }
+
   form {
     display: flex;
     gap: 1.5rem;
     flex-direction: column;
+
     .form-row {
       display: flex;
       flex-direction: column;
       width: 100%;
+
       input,
       textarea {
         outline: none;
         border: 1px solid $color-buttons;
         padding: 0.9rem 1.3rem;
         border-radius: 8px;
+
         ::placeholder {
           color: black;
           opacity: 0.7;
         }
       }
+
       textarea {
         height: 100px;
       }
+
       button {
         outline: none;
         border: none;
@@ -1524,13 +1591,20 @@
   font-size: 24px;
 }
 
-@media only screen and (max-width: 768px) {
-  .contact-us-info {
-    flex-basis: 100%;
-  }
+@media(max-width: 760px) {
 
   .contact-us-form-container {
-    flex-basis: 100%;
+    padding: 1rem;
+    width: 100%;
+  }
+}
+
+@media(max-width: 760px) {
+  .contact-us-info {}
+
+  .contact-us-form-container {
+    padding: 1rem;
+    width: 100%;
   }
 }
 

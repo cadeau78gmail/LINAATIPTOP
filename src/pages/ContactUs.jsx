@@ -80,7 +80,7 @@ const ContactUs = () => {
         </div>
 
         <div className="contact-us-info">
-          <div className="con">
+          <div className="details">
             <div className="contact1">
               <div>
                 <strong>Entebbe, Uganda</strong>
