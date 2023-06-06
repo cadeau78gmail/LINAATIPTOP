@@ -7,18 +7,34 @@ import {
 import { useForm } from "react-hook-form";
 import HeroSection from "../components/HeroSection";
 import { BsWhatsapp } from "react-icons/bs";
+import axios from "axios";
+import { Report } from "notiflix";
 // import "./ContactUs.css";
 
 const ContactUs = () => {
   const {
     register,
     handleSubmit,
+    reset,
     formState: { errors },
   } = useForm();
-  const onSubmit = (data) => {
-    const mailtoLink = `mailto:robertwilly668@gmail.com?subject=Contact Form Submission&body=Name: ${data.name}%0D%0AEmail: ${data.email}%0D%0AMessage: ${data.message}`;
-    console.log(data);
-    window.location.href = mailtoLink;
+  const onSubmit = async (data) => {
+    try {
+      const response = await axios.post(
+        "https://tiptopapi.onrender.com/contact",
+        data
+      );
+      Report.success(
+        "Message Sent Successfully",
+        "Thank you for contacting Tip Top Consultancy. We have received your message and will get back to you shortly.",
+        "Okay"
+      );
+      reset();
+      // Handle success
+    } catch (error) {
+      // Handle error
+      console.log(error.response);
+    }
   };
 
   // const defaultCenter = {
@@ -95,7 +111,7 @@ const ContactUs = () => {
               <div className="contact-us-section">
                 <FaEnvelope className="contact-us-icon" />
                 <p>
-                  <a href="mailto:info@tiptopconsultancy.com">
+                  <a href="mailto:tiptopconsultancy2@gmail.com">
                     tiptopconsultancy2@gmail.com
                   </a>
                 </p>
@@ -103,7 +119,7 @@ const ContactUs = () => {
               <div className="contact-us-section">
                 <BsWhatsapp className="contact-us-icon" />
                 <p>
-                  <a href="tel:+11234567890">
+                  <a href="tel:+256706438476">
                     {" "}
                     +256706438476
                     <br /> +250785486343
@@ -113,7 +129,7 @@ const ContactUs = () => {
               <div className="contact-us-section">
                 <FaPhone className="contact-us-icon" />
                 <p>
-                  <a href="tel:+11234567890"> +256706438476</a>
+                  <a href="tel:+256706438476"> +256706438476</a>
                 </p>
               </div>
               {/* <div className="contact-us-section">
@@ -140,7 +156,7 @@ const ContactUs = () => {
               <div className="contact-us-section">
                 <FaEnvelope className="contact-us-icon" />
                 <p>
-                  <a href="mailto:info@tiptopconsultancy.com">
+                  <a href="mailto:tiptopconsultancy2@gmail.com">
                     tiptopconsultancy2@gmail.com
                   </a>
                 </p>
@@ -148,7 +164,7 @@ const ContactUs = () => {
               <div className="contact-us-section">
                 <BsWhatsapp className="contact-us-icon" />
                 <p>
-                  <a href="tel:+11234567890">
+                  <a href="tel:+250785486343">
                     {" "}
                     +250785486343 <br /> +256706438476
                   </a>
@@ -157,7 +173,7 @@ const ContactUs = () => {
               <div className="contact-us-section">
                 <FaPhone className="contact-us-icon" />
                 <p>
-                  <a href="tel:+11234567890">+250788252005</a>
+                  <a href="tel:+250788252005">+250788252005</a>
                 </p>
               </div>
               {/* <div className="contact-us-section">
