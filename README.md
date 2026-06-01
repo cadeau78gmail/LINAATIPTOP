@@ -1,26 +1,20 @@
-# Tip Top Consultancy.
+# Tip Top Consultancy
 
-This is a website for Tip Top Consultancy., a company that provides education consultancy services.
+This is a website for Tip Top Consultancy, a company that provides education consultancy services.
 
 ## Technologies Used
+- HTML
+- CSS
+- JavaScript
 
-- React.js
-- Vite.js
-- Sass
+## Pages
+- **Home** - Main landing page
+- **About** - About the company
+- **Shop** - Products and services
 
-## Getting Started
+## How to Run
+1. Clone the repository
+2. Open `index.html` in your browser
 
-1. Clone this repository to your local machine.
-2. Run `npm install` to install the necessary dependencies.
-3. Run `npm start` to start the development server.
-4. Open your browser and navigate to `http://localhost:3000`.
-
-## Folder Structure
-
-
-
-
-
-
-
-
+## Live Site
+[tiptopconsultancy.vercel.app](https://tiptopconsultancy.vercel.app)
